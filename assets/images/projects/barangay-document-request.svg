@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+    <!-- Page background -->
+    <rect width="1200" height="675" fill="#0b0e14"/>
+
+    <!-- Browser title bar -->
+    <rect x="0" y="0" width="1200" height="46" fill="#161b27"/>
+    <circle cx="26" cy="23" r="7" fill="#ff5f57"/>
+    <circle cx="50" cy="23" r="7" fill="#febc2e"/>
+    <circle cx="74" cy="23" r="7" fill="#28c840"/>
+
+    <!-- Address bar -->
+    <rect x="110" y="13" width="420" height="20" rx="10" fill="#0e131c" stroke="#232b3d"/>
+    <text x="300" y="28" text-anchor="middle" font-family="Inter, Arial, sans-serif"
+          font-size="12" fill="#a9b2c5">barangay-document-request-system</text>
+
+    <!-- Sidebar -->
+    <rect x="0" y="46" width="230" height="629" fill="#11151f" stroke="#232b3d" stroke-width="1"/>
+    <circle cx="38" cy="84" r="14" fill="#00d4ff" opacity="0.25"/>
+    <text x="38" y="89" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#00d4ff">&lt;/&gt;</text>
+    <text x="64" y="89" font-family="Inter, Arial, sans-serif" font-size="15" fill="#f1f5f9" font-weight="600">Barangay System</text>
+
+    <!-- Sidebar menu items -->
+    <rect x="14" y="130" width="200" height="34" rx="8" fill="rgba(0,212,255,0.10)" stroke="rgba(0,212,255,0.4)" stroke-width="1"/>
+    <text x="30" y="152" font-family="Inter, Arial, sans-serif" font-size="13" fill="#00d4ff">Home</text>
+
+    <rect x="14" y="176" width="200" height="34" rx="8" fill="#1a2030"/>
+    <text x="30" y="198" font-family="Inter, Arial, sans-serif" font-size="13" fill="#a9b2c5">Request Document</text>
+
+    <rect x="14" y="222" width="200" height="34" rx="8" fill="#1a2030"/>
+    <text x="30" y="244" font-family="Inter, Arial, sans-serif" font-size="13" fill="#a9b2c5">Manage Requests</text>
+
+    <rect x="14" y="268" width="200" height="34" rx="8" fill="#1a2030"/>
+    <text x="30" y="290" font-family="Inter, Arial, sans-serif" font-size="13" fill="#a9b2c5">Records</text>
+
+    <rect x="14" y="314" width="200" height="34" rx="8" fill="#1a2030"/>
+    <text x="30" y="336" font-family="Inter, Arial, sans-serif" font-size="13" fill="#a9b2c5">Chatbot</text>
+
+    <!-- Main content -->
+    <text x="280" y="96" font-family="Poppins, Arial, sans-serif" font-size="24" font-weight="600" fill="#f1f5f9">Request a Document</text>
+    <text x="280" y="122" font-family="Inter, Arial, sans-serif" font-size="13" fill="#a9b2c5">Fill in the form and submit your request online.</text>
+
+    <!-- Form card -->
+    <rect x="280" y="148" width="560" height="220" rx="14" fill="#161b27" stroke="#232b3d"/>
+    <text x="306" y="184" font-family="Inter, Arial, sans-serif" font-size="13" fill="#00d4ff">Full Name</text>
+    <rect x="306" y="194" width="250" height="34" rx="8" fill="#0e131c" stroke="#232b3d"/>
+
+    <text x="578" y="184" font-family="Inter, Arial, sans-serif" font-size="13" fill="#00d4ff">Document Type</text>
+    <rect x="578" y="194" width="240" height="34" rx="8" fill="#0e131c" stroke="#232b3d"/>
+
+    <text x="306" y="262" font-family="Inter, Arial, sans-serif" font-size="13" fill="#00d4ff">Purpose</text>
+    <rect x="306" y="272" width="512" height="34" rx="8" fill="#0e131c" stroke="#232b3d"/>
+
+    <!-- Submit button -->
+    <rect x="306" y="322" width="150" height="34" rx="8" fill="#00d4ff"/>
+    <text x="381" y="344" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#000" font-weight="600">Submit Request</text>
+
+    <!-- Recent requests table -->
+    <text x="280" y="416" font-family="Poppins, Arial, sans-serif" font-size="18" font-weight="600" fill="#f1f5f9">Recent Requests</text>
+    <rect x="280" y="432" width="640" height="150" rx="14" fill="#161b27" stroke="#232b3d"/>
+    <text x="306" y="462" font-family="Inter, Arial, sans-serif" font-size="12" fill="#a9b2c5">ID</text>
+    <text x="390" y="462" font-family="Inter, Arial, sans-serif" font-size="12" fill="#a9b2c5">Requestor</text>
+    <text x="540" y="462" font-family="Inter, Arial, sans-serif" font-size="12" fill="#a9b2c5">Document</text>
+    <text x="700" y="462" font-family="Inter, Arial, sans-serif" font-size="12" fill="#a9b2c5">Status</text>
+    <line x1="280" y1="476" x2="920" y2="476" stroke="#232b3d"/>
+    <text x="306" y="502" font-family="Inter, Arial, sans-serif" font-size="13" fill="#f1f5f9">001</text>
+    <text x="390" y="502" font-family="Inter, Arial, sans-serif" font-size="13" fill="#f1f5f9">Juan Dela Cruz</text>
+    <text x="540" y="502" font-family="Inter, Arial, sans-serif" font-size="13" fill="#f1f5f9">Barangay Clearance</text>
+    <text x="700" y="502" font-family="Inter, Arial, sans-serif" font-size="12" fill="#28c840">Approved</text>
+    <line x1="280" y1="520" x2="920" y2="520" stroke="#232b3d"/>
+    <text x="306" y="546" font-family="Inter, Arial, sans-serif" font-size="13" fill="#f1f5f9">002</text>
+    <text x="390" y="546" font-family="Inter, Arial, sans-serif" font-size="13" fill="#f1f5f9">Maria Santos</text>
+    <text x="540" y="546" font-family="Inter, Arial, sans-serif" font-size="13" fill="#f1f5f9">Certificate of Indigency</text>
+    <text x="700" y="546" font-family="Inter, Arial, sans-serif" font-size="12" fill="#febc2e">Pending</text>
+
+    <!-- Chatbot bubble -->
+    <rect x="960" y="430" width="220" height="190" rx="14" fill="#161b27" stroke="#00d4ff" stroke-width="1.5"/>
+    <text x="982" y="462" font-family="Poppins, Arial, sans-serif" font-size="14" font-weight="600" fill="#00d4ff">Chatbot Assistant</text>
+
+    <rect x="982" y="478" width="150" height="40" rx="10" fill="#1e2940"/>
+    <text x="998" y="502" font-family="Inter, Arial, sans-serif" font-size="11" fill="#a9b2c5">Hello! How can I</text>
+    <text x="998" y="516" font-family="Inter, Arial, sans-serif" font-size="11" fill="#a9b2c5">help you today?</text>
+
+    <rect x="1072" y="532" width="88" height="34" rx="10" fill="#00d4ff"/>
+    <text x="1116" y="554" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#000">I need a clearance</text>
+
+    <rect x="982" y="580" width="180" height="30" rx="15" fill="#1a2030" stroke="#232b3d"/>
+    <text x="1000" y="600" font-family="Inter, Arial, sans-serif" font-size="11" fill="#6b7488">Type a message...</text>
+</svg>
