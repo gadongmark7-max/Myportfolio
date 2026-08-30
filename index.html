@@ -1,22 +1,65 @@
-<?php
-// Set $basePath to '' because index.php is in the portfolio root folder.
-$basePath = '';
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-// Load your personal information (name, email, etc.)
-require_once __DIR__ . '/includes/config.php';
+    <!-- Basic SEO -->
+    <title>Mark Gadong | Beginner Web Developer</title>
+    <meta name="description" content="Personal portfolio of Mark Gadong, a beginner web developer learning HTML, CSS, JavaScript, Bootstrap, PHP, and MySQL.">
+    <meta name="author" content="Mark Gadong">
 
-// Choose the profile photo.
-// Until you save your own photo as assets/images/profile.jpg,
-// the placeholder image is used automatically.
-$profileImage = $basePath . 'assets/images/profile.jpg';
-$profileFile  = $site['root'] . '/assets/images/profile.jpg';
-if (!file_exists($profileFile)) {
-    $profileImage = $basePath . 'assets/images/profile-placeholder.svg';
-}
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
 
-// Include the HTML head and navigation bar
-require __DIR__ . '/includes/header.php';
-?>
+    <!-- Open Graph (used when the link is shared on social media) -->
+    <meta property="og:title" content="Mark Gadong | Beginner Web Developer">
+    <meta property="og:description" content="A beginner web developer portfolio showing my skills, learning journey, and first real project.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts: Poppins for headings, Inter for body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html#home">
+                <span class="brand-dot">&lt;/&gt;</span> Mark Gadong
+            </a>
+
+            <!-- Hamburger button for mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#learning">Learning</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
 
     <!-- ==============================================
          HERO SECTION
@@ -28,13 +71,13 @@ require __DIR__ . '/includes/header.php';
                 <!-- LEFT: Text -->
                 <div class="col-12 col-lg-6 order-1 order-lg-1 text-center text-lg-start">
                     <p class="hero-small reveal">Hi, I'm</p>
-                    <h1 class="hero-name reveal"><?php echo $site['name']; ?></h1>
-                    <p class="hero-role reveal"><?php echo $site['role']; ?></p>
-                    <p class="hero-intro reveal"><?php echo $site['intro']; ?></p>
+                    <h1 class="hero-name reveal">Mark Gadong</h1>
+                    <p class="hero-role reveal">Beginner Web Developer</p>
+                    <p class="hero-intro reveal">I'm currently learning web development and building practical web applications using HTML, CSS, JavaScript, Bootstrap, PHP, and MySQL.</p>
 
                     <div class="hero-buttons reveal">
-                        <a href="#projects" class="btn btn-accent"><?php echo $site['btn_work']; ?> <i class="bi bi-arrow-right"></i></a>
-                        <a href="<?php echo $basePath; ?>index.php#contact" class="btn btn-outline-accent"><?php echo $site['btn_contact']; ?></a>
+                        <a href="index.html#projects" class="btn btn-accent">View My Work <i class="bi bi-arrow-right"></i></a>
+                        <a href="index.html#contact" class="btn btn-outline-accent">Contact Me</a>
                     </div>
                 </div>
 
@@ -42,7 +85,7 @@ require __DIR__ . '/includes/header.php';
                 <div class="col-12 col-lg-6 order-2 order-lg-2 text-center">
                     <div class="hero-photo-wrap reveal">
                         <div class="hero-photo-frame">
-                            <img src="<?php echo $profileImage; ?>" alt="Profile photo of <?php echo $site['name']; ?>" class="img-fluid hero-photo">
+                            <img src="assets/images/profile.jpg" alt="Profile photo of Mark Gadong" class="img-fluid hero-photo">
                         </div>
 
                         <!-- Floating technology badges -->
@@ -68,7 +111,7 @@ require __DIR__ . '/includes/header.php';
                 <!-- LEFT: Photo -->
                 <div class="col-12 col-lg-5 text-center reveal">
                     <div class="about-photo-frame">
-                        <img src="<?php echo $profileImage; ?>" alt="Photo of <?php echo $site['name']; ?>" class="img-fluid about-photo">
+                        <img src="assets/images/profile.jpg" alt="Photo of Mark Gadong" class="img-fluid about-photo">
                     </div>
                 </div>
 
@@ -312,7 +355,7 @@ require __DIR__ . '/includes/header.php';
                 <div class="col-12 col-lg-9">
                     <div class="project-card reveal">
                         <div class="project-image">
-                            <img src="<?php echo $basePath; ?>assets/images/projects/request-1.png"
+                            <img src="assets/images/projects/request-1.png"
                                  alt="Screenshot of the Barangay Document Request System with Chatbot" class="img-fluid">
                         </div>
 
@@ -342,7 +385,7 @@ require __DIR__ . '/includes/header.php';
                                 <li><i class="bi bi-check-circle"></i> Chatbot that helps answer user questions</li>
                             </ul>
 
-                            <a href="<?php echo $basePath; ?>projects/barangay-document-request.php"
+                            <a href="projects/barangay-document-request.html"
                                class="btn btn-accent">View Project <i class="bi bi-arrow-right"></i></a>
                         </div>
                     </div>
@@ -360,19 +403,6 @@ require __DIR__ . '/includes/header.php';
             <h2 class="section-title text-center mb-2 reveal">Let's Build Something Together</h2>
             <p class="section-sub reveal">Have a question or a small project idea? Send me a message.</p>
 
-            <!-- Show the result of sending a message (success / error) -->
-            <?php if (isset($_GET['status']) && $_GET['status'] === 'success'): ?>
-                <div class="alert alert-success alert-dismissible fade show contact-alert" role="alert">
-                    <i class="bi bi-check-circle-fill me-1"></i> Your message has been sent. Thank you!
-                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-                </div>
-            <?php elseif (isset($_GET['status']) && $_GET['status'] === 'error'): ?>
-                <div class="alert alert-danger alert-dismissible fade show contact-alert" role="alert">
-                    <i class="bi bi-exclamation-triangle-fill me-1"></i> Something went wrong. Please try again.
-                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-                </div>
-            <?php endif; ?>
-
             <div class="row g-5 mt-2">
                 <!-- LEFT: Contact information -->
                 <div class="col-12 col-lg-5 text-center text-lg-start reveal">
@@ -383,11 +413,11 @@ require __DIR__ . '/includes/header.php';
                     </p>
 
                     <div class="contact-info">
-                        <a href="mailto:<?php echo $site['email']; ?>" class="contact-item">
+                        <a href="mailto:gadongmark7@gmail.com" class="contact-item">
                             <i class="bi bi-envelope-at"></i>
-                            <span><?php echo $site['email']; ?></span>
+                            <span>gadongmark7@gmail.com</span>
                         </a>
-                        <a href="<?php echo $site['github']; ?>" class="contact-item" target="_blank" rel="noopener noreferrer">
+                        <a href="https://github.com/gadongmark7-max" class="contact-item" target="_blank" rel="noopener noreferrer">
                             <i class="bi bi-github"></i>
                             <span>GitHub</span>
                         </a>
@@ -396,7 +426,7 @@ require __DIR__ . '/includes/header.php';
 
                 <!-- RIGHT: Contact form -->
                 <div class="col-12 col-lg-7 reveal">
-                    <form class="contact-form" action="<?php echo $basePath; ?>contact.php" method="post">
+                    <form class="contact-form" action="mailto:gadongmark7@gmail.com" method="post" enctype="text/plain">
                         <div class="row g-3">
                             <div class="col-12 col-md-6">
                                 <label for="name" class="form-label">Your Name</label>
@@ -420,7 +450,22 @@ require __DIR__ . '/includes/header.php';
         </div>
     </section>
 
-<?php
-// Include the footer (closes the page)
-require __DIR__ . '/includes/footer.php';
-?>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container text-center">
+            <a class="footer-brand" href="index.html#home">Mark Gadong</a>
+            <p class="footer-note">Building my future one line of code at a time.</p>
+            <p class="footer-copy">&copy; 2026 Mark Gadong. All rights reserved.</p>
+            <a class="back-to-top" href="index.html#home" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript bundle (for the navbar, scrollspy, modals) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom scripts -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
